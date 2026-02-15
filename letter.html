@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Love Letter</title>
+  <style>
+    body {
+      margin: 0;
+      background: #f5dcdc;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: cursive;
+    }
+
+    .container {
+      text-align: center;
+    }
+
+    .envelope {
+      width: 300px;
+      height: 200px;
+      background: #ff6f61;
+      position: relative;
+      margin: auto;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .letter {
+      position: absolute;
+      width: 90%;
+      height: 80%;
+      background: white;
+      top: 100%;
+      left: 5%;
+      padding: 15px;
+      transition: 0.5s;
+      border-radius: 10px;
+    }
+
+    .buttons {
+      margin-top: 20px;
+    }
+
+    button {
+      padding: 10px 20px;
+      border-radius: 20px;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+      margin: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="envelope">
+      <div class="letter" id="letter">
+        <h3>Dear Love 💌</h3>
+        <p>"I don't just want to be,<br>
+        with you. I want to be the<br>
+        one who makes your<br>
+        life beautiful"<br>
+        I Love you</p>
+      </div>
+    </div>
+
+    <div class="buttons">
+      <button onclick="openLetter()">Open</button>
+      <button onclick="closeLetter()">Close</button>
+    </div>
+  </div>
+
+  <script>
+    function openLetter() {
+      document.getElementById("letter").style.top = "10px";
+    }
+
+    function closeLetter() {
+      document.getElementById("letter").style.top = "100%";
+    }
+  </script>
+
+</body>
+</html>
